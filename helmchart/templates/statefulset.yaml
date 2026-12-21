@@ -81,8 +81,7 @@ spec:
               protocol: TCP
           volumeMounts:
             - name: config
-              mountPath: /app/config/config.yaml
-              subPath: config.yaml
+              mountPath: /app/config
               readOnly: true
             {{- if and .Values.data.tls.https_enabled .Values.data.tls.secretName }}
             - name: tls-certs

@@ -5,7 +5,7 @@ namespace: sahamatinet-agent
 image:
   repository: sahamatidevsecops/sna
   pullPolicy: IfNotPresent
-  tag: "v1.5.1"
+  tag: "v1.6.0"
 
 imagePullSecrets: []
 
@@ -118,9 +118,9 @@ global:
   app_gateway_ingress_class: azure/application-gateway
 
 hpa:
-  enabled: true
+  enabled: false
   minReplicas: 1
-  maxReplicas: 3
+  maxReplicas: 1
   cpuTarget: 80
   scaleDownWindow: 300
 
